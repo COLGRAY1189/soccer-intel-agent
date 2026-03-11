@@ -1,0 +1,17 @@
+{
+  "name": "soccer-intel-agent",
+  "version": "1.0.0",
+  "description": "Global soccer intelligence agent — league standings, live scores, team profiles, top scorers, and match day reports across 9+ leagues via x402 micropayments",
+  "type": "module",
+  "scripts": {
+    "start": "bun run index.ts",
+    "dev": "bun --watch index.ts"
+  },
+  "dependencies": {
+    "@lucid-agents/core": "^2.5.0",
+    "@lucid-agents/http": "^1.10.2",
+    "@lucid-agents/hono": "^0.9.6",
+    "@lucid-agents/payments": "^2.5.0",
+    "zod": "^4.0.0"
+  }
+}
